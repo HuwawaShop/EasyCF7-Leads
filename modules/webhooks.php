@@ -1,0 +1,3 @@
+<?php
+// Webhooks module placeholder.
+?>
